@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "at": 4,
+      "device": "boot",
+      "fields": {
+        "active": 0,
+        "layout": 1,
+        "confirmed": 1
+      }
+    },
+    {
+      "at": 13,
+      "device": "write",
+      "fields": {
+        "slot": 1,
+        "bytes": 16
+      }
+    },
+    {
+      "at": 20,
+      "device": "write",
+      "fields": {
+        "slot": 1,
+        "bytes": 27,
+        "power": 0
+      }
+    },
+    {
+      "at": 28,
+      "device": "boot",
+      "fields": {
+        "candidate": 1,
+        "stage": 1
+      }
+    },
+    {
+      "at": 34,
+      "device": "boot",
+      "fields": {
+        "active": 1,
+        "stage": 2,
+        "confirmed": 0
+      }
+    },
+    {
+      "at": 40,
+      "device": "power",
+      "fields": {
+        "state": 0
+      }
+    },
+    {
+      "at": 48,
+      "device": "boot",
+      "fields": {
+        "active": 0,
+        "layout": 1,
+        "confirmed": 1
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "old-meter",
+      "at": 8,
+      "precision": 1,
+      "acceptPausedTail": true
+    },
+    {
+      "id": "install",
+      "at": 10,
+      "slot": 1,
+      "layout": 2
+    },
+    {
+      "id": "fine",
+      "at": 37,
+      "precision": 2,
+      "acceptWait": true
+    },
+    {
+      "id": "resume",
+      "at": 49,
+      "precision": 2
+    }
+  ]
+}

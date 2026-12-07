@@ -1,0 +1,16 @@
+{
+  "ram": 64,
+  "flash": 160,
+  "page": 16,
+  "regs": {
+    "active": 0,
+    "candidate": 1,
+    "bootStage": 0,
+    "layout": 1,
+    "confirmed": 0
+  },
+  "clear": [],
+  "sector": 32,
+  "storageType": "nor",
+  "retainRamBytes": 0
+}

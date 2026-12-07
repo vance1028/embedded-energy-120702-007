@@ -1,0 +1,45 @@
+{
+  "board": 17,
+  "bootInterface": 2,
+  "slots": [
+    [
+      0,
+      64
+    ],
+    [
+      64,
+      128
+    ]
+  ],
+  "config": {
+    "pageAddresses": [
+      128,
+      144
+    ],
+    "existingLayout": 1,
+    "historicalParameters": [
+      3,
+      4,
+      7
+    ]
+  },
+  "layouts": {
+    "1": {
+      "precision": 1
+    },
+    "2": {
+      "precision": 2,
+      "needsTemp": true
+    }
+  },
+  "trial": {
+    "window": [
+      25,
+      47
+    ],
+    "oldTailTicks": 10,
+    "bootBasicTicks": 10,
+    "fineVerificationTicks": 8,
+    "nextPowerAt": 69
+  }
+}
